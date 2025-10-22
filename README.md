@@ -94,9 +94,9 @@ server {
     listen 443 ssl;
     server_name local.dev;
 
-    # -----------------------------------------------------
+    
     # ATENÇÃO: SUBSTITUA O <nome-do-usuario> E OS NOMES .pem ABAIXO
-    # -----------------------------------------------------
+    
     ssl_certificate /home/<nome-do-usuario>/.ssl/local.dev/local.dev+3.pem;
     ssl_certificate_key /home/<nome-do-usuario>/.ssl/local.dev/local.dev+3-key.pem;
 
@@ -131,8 +131,6 @@ sudo systemctl reload nginx
 
 Passo 5: Testar o Acesso
 Abra seu navegador (você pode precisar reiniciá-lo) e acesse:
-https://local.dev
-
 https://local.dev
 
 Você deverá ver a mensagem "SSL local com MKCert e Nginx está funcionando!" e o ícone de cadeado verde/seguro, indicando que o certificado é confiável.
